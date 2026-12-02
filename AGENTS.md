@@ -65,12 +65,16 @@ Every entry is published in two formats:
 
 Rules:
 
-- The LinkedIn version always links back to the long-form blog entry.
-- The LinkedIn version always closes with two standing invitations: to ask
-  questions (e.g. "always happy to answer questions within my knowledge")
-  and to request topics (e.g. "if there's a specific topic you want covered,
-  comment and we'll dig into it next time"). Exact wording can vary per post;
-  both must be present.
+- LinkedIn format (owner, 2026-12-02 — the 2026-10-21 reach-experiment
+  format is now permanent; replaces the earlier headline, TL;DR and
+  standing-invitations rules):
+  - Open with a first-person concrete case in the first 2-3 lines (visible
+    before "...more"), not an abstract thesis, headline or TL;DR.
+  - Close with one specific question to readers instead of generic
+    "ask questions / request topics" invitations.
+  - The link to the long-form blog entry goes at the end of the post body,
+    not in a comment.
+  - Short: 1-2 facts max, the rest stays on the blog.
 - The LinkedIn version includes hashtags to help reach (owner, 2026-09-14).
   Tags are picked per entry — specific and on-topic (recurring topic +
   entry angle), not a copy-pasted boilerplate set reused across posts.
@@ -78,33 +82,10 @@ Rules:
   LinkedIn's API doesn't render Markdown; `**bold**`, `_italic_`, `# headers`,
   etc. post as literal characters. No Markdown syntax anywhere in the
   LinkedIn file, including in list bullets/CTAs.
-- The LinkedIn version opens with a "TL;DR" line — a short summary of what
-  the post is about, before the rest of the text (owner, 2026-09-14).
-- The TL;DR must be visually set off from the rest of the post (owner,
-  2026-09-14) — plain "TL;DR:" prose reads as just another paragraph.
-  Since Markdown is banned (no `**bold**`, no `---` rules), use LinkedIn-
-  native plain-text formatting: a Unicode bold label (e.g. 𝗧𝗟;𝗗𝗥) — not the
-  literal characters `**TL;DR**` — followed by the summary, then a plain
-  divider line to mark where the TL;DR ends and the post body begins. Use
-  a spaced dot row (`• • • • • • • • • •`), NOT repeated box-drawing dashes
-  (`───────────`) — the latter was tried and renders on LinkedIn as one
-  solid black bar, not a subtle line (caught 2026-09-14, don't repeat).
-  These are real Unicode characters/repeated punctuation, not Markdown
-  syntax, so they render as typed.
-- LinkedIn posts are roughly half the length of earlier drafts (owner,
-  2026-09-14) — cut supporting detail and let the blog carry the full
-  breakdown; the LinkedIn version's job is to summarize and drive the
-  click-through, not restate the entry.
-- The LinkedIn version opens with a bold headline naming the post's subject
-  (owner, 2026-09-14), above the TL;DR line — so it's clear what the post
-  is about before reading further. Same Unicode-bold technique as the
-  TL;DR label, not literal `**asterisks**`.
-- The LinkedIn version highlights a handful of key theses/terms in bold
-  through the body (owner, 2026-09-14) — plain unbroken paragraphs read as
-  "too bare." Bold the load-bearing claim of a paragraph (e.g. "Line item,
-  not buffer.") or a named method/term being introduced, using the same
-  Unicode-bold technique. Moderate use — enough to make the post skimmable,
-  not every sentence.
+- Light Unicode bold (e.g. 𝗯𝗼𝗹𝗱) on a few load-bearing claims or named
+  terms — not literal `**asterisks**`. Any divider is a spaced dot row
+  (`• • • • •`), never box-drawing dashes (they render as one black bar,
+  caught 2026-09-14).
 - Leave detailed caveats/limitations (unverified-claim hedging, etc.) off
   the LinkedIn version (owner, 2026-09-14) — that level of nuance belongs
   on the blog, inline next to each claim (no separate "The honest gap"
