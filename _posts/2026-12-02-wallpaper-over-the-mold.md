@@ -3,7 +3,7 @@ layout: post
 title: "Wallpaper Over the Mold: What \"Make No Mistakes\" Actually Orders"
 date: 2026-12-02
 topics: [ai, processes]
-related_posts: [2026-11-25-the-agent-says-pushed, 2026-11-03-update-the-inspectors-checklist, 2026-10-14-the-afternoon-i-lost-to-a-prompt, 2026-10-21-false-pass-false-fail]
+related_posts: [2026-11-25-the-agent-says-pushed, 2026-11-03-update-the-inspectors-checklist, 2026-10-14-the-afternoon-i-lost-to-a-prompt, 2026-10-21-false-pass-false-fail, 2026-12-15-nine-hand-backs-for-one-sentence]
 image: /assets/images/entries/2026-12-02-wallpaper-over-the-mold.jpg
 ---
 
@@ -367,6 +367,10 @@ check myself.
 
 One thing these sources do not tell me: how often an agent takes the exit on a job it could
 have finished. A contractor who phones about every nail is a cost too.
+
+A later post follows the exit one step further, to a call that was made and never reached
+the owner:
+[nine hand-backs for one sentence]({% post_url 2026-12-15-nine-hand-backs-for-one-sentence %}).
 
 ## The exit, not the wording
 
